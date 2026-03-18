@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cornerstone Program Walkthrough</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" id="top">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">CB</span>
+          <div class="brand-copy">
+            <p class="eyebrow">Cornerstone walkthrough</p>
+            <p class="brand-title">Expense card pilot</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <a href="#tour">Start here</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#guardrails">What blocks misuse</a>
+          <a href="#decision-room">Decision now</a>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy">
+          <p class="eyebrow">Plain-language walkthrough</p>
+          <h1>
+            <span class="hero-intro">A simpler way to</span>
+            <span class="hero-main">understand the expense card program</span>
+          </h1>
+          <p class="kicker">Bank-issued, processor-managed, corporate-controlled prepaid spend</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#tour">Start with the four questions</a>
+            <button class="button secondary" id="jump-to-decision" type="button">Jump to launch decision</button>
+          </div>
+          <div class="hero-points">
+            <span>Who holds the money</span>
+            <span>How controls work</span>
+            <span>Why ATM is deferred</span>
+          </div>
+        </section>
+
+        <aside class="hero-panel">
+          <div class="hero-panel-head">
+            <div>
+              <p class="panel-label">At a glance</p>
+              <p class="hero-panel-title">Pilot snapshot</p>
+            </div>
+            <span class="pulse-dot" aria-hidden="true"></span>
+          </div>
+          <div class="stat-grid">
+            <article>
+              <span class="stat-value">500</span>
+              <span class="stat-label">Pilot employees</span>
+            </article>
+            <article>
+              <span class="stat-value">12 weeks</span>
+              <span class="stat-label">Target launch</span>
+            </article>
+            <article>
+              <span class="stat-value">&lt;300ms</span>
+              <span class="stat-label">Auth decision</span>
+            </article>
+            <article>
+              <span class="stat-value">INR 2 lakh</span>
+              <span class="stat-label">Wallet ceiling</span>
+            </article>
+          </div>
+          <div class="hero-strip">
+            <span>Bank owns float</span>
+            <span>M2P runs controls</span>
+            <span>Corporate funds spend</span>
+          </div>
+          <p class="hero-panel-note">
+            One bank-held pool, instant ledger allocation, and real-time spend control before approval.
+          </p>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section intro-grid" id="tour">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Start Here</p>
+          <h2>Four questions, four clear answers</h2>
+          <p>
+            Pick the question the user is likely asking. The answer panel keeps the explanation
+            short, direct, and free from unnecessary platform jargon.
+          </p>
+        </div>
+
+        <div class="question-layout">
+          <div class="question-nav" id="question-nav"></div>
+          <article class="answer-panel" id="question-panel" aria-live="polite"></article>
+        </div>
+      </section>
+
+      <section class="section" id="how-it-works">
+        <div class="section-heading">
+          <p class="eyebrow">How It Works</p>
+          <h2>First see the money path, then see who does what</h2>
+          <p>
+            The hardest part of this program is usually separating bank money movement from internal
+            ledger movement. This view makes that distinction visible immediately.
+          </p>
+        </div>
+
+        <div class="money-map" id="money-map"></div>
+
+        <div class="story-grid">
+          <article class="surface-card">
+            <div class="card-heading">
+              <p class="eyebrow">Step by step</p>
+              <h3>The spend journey</h3>
+            </div>
+            <div class="stepper" id="flow-nav"></div>
+          </article>
+
+          <article class="story-panel" id="flow-panel" aria-live="polite"></article>
+        </div>
+
+        <div class="story-grid roles-grid">
+          <article class="surface-card">
+            <div class="card-heading">
+              <p class="eyebrow">Who does what</p>
+              <h3>Choose a stakeholder</h3>
+            </div>
+            <div class="role-switcher" id="role-switcher"></div>
+          </article>
+
+          <article class="story-panel" id="role-panel" aria-live="polite"></article>
+        </div>
+      </section>
+
+      <section class="section" id="guardrails">
+        <div class="section-heading">
+          <p class="eyebrow">Guardrails</p>
+          <h2>What blocks misuse before money leaves the system</h2>
+          <p>
+            Controls are grouped by who owns them. This is easier to read than a long list of
+            control types because the user can quickly tell what is fixed, configurable, or always
+            enforced.
+          </p>
+        </div>
+
+        <div class="guardrail-grid" id="guardrail-grid"></div>
+
+        <div class="story-grid guardrail-story">
+          <article class="surface-card">
+            <div class="card-heading">
+              <p class="eyebrow">UPI fraud concern</p>
+              <h3>How the program answers the common objection</h3>
+            </div>
+            <div class="safeguard-switcher" id="safeguard-selector"></div>
+          </article>
+
+          <article class="story-panel" id="safeguard-panel" aria-live="polite"></article>
+        </div>
+
+        <article class="decision-order-card">
+          <div class="card-heading">
+            <p class="eyebrow">Decision order</p>
+            <h3>What the authorization engine checks first</h3>
+          </div>
+          <div class="decision-line" id="decision-line"></div>
+          <div class="decline-grid" id="decline-grid"></div>
+        </article>
+      </section>
+
+      <section class="section" id="decision-room">
+        <div class="section-heading">
+          <p class="eyebrow">Decision Room</p>
+          <h2>What needs attention before pilot launch</h2>
+          <p>
+            This combines launch risks with the ATM recommendation, so the user can see what needs
+            mitigation now and what should be deferred deliberately.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <article class="surface-card">
+            <div class="card-heading">
+              <p class="eyebrow">Top risks</p>
+              <h3>Pick a risk to inspect</h3>
+            </div>
+            <div class="risk-switcher" id="risk-switcher"></div>
+          </article>
+
+          <article class="story-panel danger-panel" id="risk-panel" aria-live="polite"></article>
+        </div>
+
+        <div class="decision-grid">
+          <div class="option-grid" id="option-grid"></div>
+          <article class="recommendation-card">
+            <div class="card-heading">
+              <p class="eyebrow">Recommendation</p>
+              <h3>Defer ATM from the pilot</h3>
+            </div>
+            <p class="recommendation-copy" id="recommendation-copy"></p>
+            <div class="workaround-list" id="workaround-list"></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
